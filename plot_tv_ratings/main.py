@@ -104,7 +104,7 @@ def plot_ratings(show, filename, best, worst):
         align='left', bgcolor="#f1f1f1", showarrow=False
         )
     fig.show()
-    fig.write_html(f'{DIR_PATH}/output/{filename}.html')
+    fig.write_html(f'{DIR_PATH}/output/{filename}.html', include_plotlyjs='cdn')
 
 
 # main processing

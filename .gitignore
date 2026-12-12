@@ -127,3 +127,9 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# plot_covid_data working files (downloaded data and generated graphs)
+plot_covid_data/input/
+plot_covid_data/output/
+plot_covid_data/new.csv
+plot_covid_data/old.csv

@@ -130,7 +130,7 @@ def plot_pixels(filename, clusters, centroids):
     fig = go.Figure(charts)
     fig = fig.update_layout(showlegend=False)
     filename = filename.split('/')[-1].split('.')[0]
-    fig.write_html(f"{filename}_plot.html")
+    fig.write_html(f"{filename}_plot.html", include_plotlyjs="cdn")
     fig.show()
 
 

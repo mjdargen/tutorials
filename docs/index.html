@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TV Show Ratings on Interactive Graphs | Michael D'Argenio</title>
+  <meta name="description"
+    content="Interactive Plotly graphs of IMDb ratings for every episode of 30 Rock, Adventure Time, Atlanta, Bob's Burgers, Mr. Robot, Seinfeld, and The Office.">
+  <meta name="author" content="Michael D'Argenio">
+  <link rel="canonical" href="https://dargen.io/tutorials/">
+  <link rel="icon" href="https://dargen.io/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <!-- same colors and font as dargen.io -->
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Space Mono", monospace;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 2rem 1rem;
+      background-color: #008080;
+    }
+
+    main {
+      max-width: 40rem;
+      margin: 0 auto;
+      background-color: #fff;
+      border: 2px solid #000;
+      box-shadow: 6px 6px 0 #000;
+    }
+
+    h1 {
+      margin: 0;
+      padding: 0.5rem 1rem;
+      font-size: 1.1rem;
+      color: #fff;
+      background-color: #721b6f;
+    }
+
+    .content {
+      padding: 1rem 1.5rem 1.5rem;
+    }
+
+    ul {
+      padding-left: 1.25rem;
+    }
+
+    li {
+      margin: 0.4rem 0;
+    }
+
+    a {
+      color: #721b6f;
+      font-weight: 700;
+    }
+
+    a:hover,
+    a:focus {
+      background-color: #ff745f;
+      color: #000;
+    }
+
+    .small {
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1>TV Show Ratings on Interactive Graphs</h1>
+    <div class="content">
+      <p>
+        The IMDb rating of every episode of a show, plotted on one interactive graph.
+        Hover over a point to see the episode.
+      </p>
+      <ul>
+        <li><a href="30_rock.html">30 Rock</a></li>
+        <li><a href="adventure_time.html">Adventure Time</a></li>
+        <li><a href="atlanta.html">Atlanta</a></li>
+        <li><a href="bobs_burgers.html">Bob's Burgers</a></li>
+        <li><a href="mr_robot.html">Mr. Robot</a></li>
+        <li><a href="seinfeld.html">Seinfeld</a></li>
+        <li><a href="the_office.html">The Office</a></li>
+      </ul>
+      <p>
+        Make your own:
+        <a href="https://www.instructables.com/TV-Show-Ratings-on-Beautiful-Graphs/">Instructables tutorial</a>
+        and the <a href="https://github.com/mjdargen/tutorials/tree/main/plot_tv_ratings">code on GitHub</a>.
+      </p>
+      <p>Another demo: <a href="covid/">interactive COVID-19 data graphs</a>.</p>
+      <p class="small">By <a href="https://dargen.io">Michael D'Argenio</a></p>
+    </div>
+  </main>
+</body>
+
+</html>
